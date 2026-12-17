@@ -1,0 +1,5 @@
+Ensure all images follow the conventions:
+Sandwich layers: "sandwich_layer_XX"
+Sandwich toppings: "sandwich_topping_XX"
+Sandwich base (only one): "sandwich_base"
+All images should be .pngs
